@@ -150,4 +150,4 @@ GCP HA VPN ゲートウェイとクラウドルーターを設定したら、次
 * Private Service Connect （PSC） IP アドレス
 * 自律システム番号（ASN）
 
-Google Cloud Platform アカウントでVPN トンネルを設定できるようになりました。 詳しくは、[HA VPN接続の作成ガイド ](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws?hl=ja)に関するGoogle Cloud ドキュメントを参照してください。
+Google Cloud Platform アカウントでVPN トンネルを設定できるようになりました。 詳しくは、[HA VPN接続の作成ガイド &#x200B;](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws?hl=ja)に関するGoogle Cloud ドキュメントを参照してください。
