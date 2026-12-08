@@ -428,7 +428,7 @@ ht-degree: 98%
 
 また、オーディエンスのデータ有効期限を設定できます。 データ有効期限は、オーディエンスメンバーシップが期限切れになるまでの日数を決定します。 データの有効期限は、1～3650日（10年）の範囲で設定できます。 デフォルトでは、この値は 30 に設定されています。
 
-オーディエンスを保存した後、External Audiences APIを使用して、データの有効期限の延長を含む外部オーディエンスのプロパティを更新できます。 有効期限を延長して、現在の有効期限を超えるオーディエンスデータを保持します。 詳しくは、[外部オーディエンスの更新](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience)および[外部オーディエンスのデータ有効期限の拡張](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)を参照してください。
+オーディエンスを保存した後、External Audiences APIを使用して、データの有効期限の延長を含む外部オーディエンスのプロパティを更新できます。 有効期限を延長して、現在の有効期限を超えるオーディエンスデータを保持します。 詳しくは、[外部オーディエンスの更新](https://experienceleague.adobe.com/ja/docs/experience-platform/segmentation/api/external-audiences#update-audience)および[外部オーディエンスのデータ有効期限の拡張](https://experienceleague.adobe.com/ja/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)を参照してください。
 
 +++
 
