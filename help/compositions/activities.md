@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
-ht-degree: 100%
+source-wordcount: '5559'
+ht-degree: 98%
 ---
 # アクティビティの概要
 
@@ -427,6 +427,8 @@ ht-degree: 100%
 マッピングを追加した後、プライマリ ID と名前空間を選択して、データベース内のターゲットプロファイルを識別できます。 プライマリ ID フィールドはプロファイルの識別に使用され、ID 名前空間は ID を識別するキーとして機能します。
 
 また、オーディエンスのデータ有効期限を設定できます。 データ有効期限は、オーディエンスメンバーシップが期限切れになるまでの日数を決定します。 データの有効期限は、1～3650日（10年）の範囲で設定できます。 デフォルトでは、この値は 30 に設定されています。
+
+オーディエンスを保存した後、External Audiences APIを使用して、データの有効期限の延長を含む外部オーディエンスのプロパティを更新できます。 有効期限を延長して、現在の有効期限を超えるオーディエンスデータを保持します。 詳しくは、[外部オーディエンスの更新](https://experienceleague.adobe.com/ja/docs/experience-platform/segmentation/api/external-audiences#update-audience)および[外部オーディエンスのデータ有効期限の拡張](https://experienceleague.adobe.com/ja/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)を参照してください。
 
 +++
 
