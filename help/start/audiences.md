@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: ht
-source-wordcount: '326'
-ht-degree: 100%
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
+workflow-type: tm+mt
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # オーディエンスの操作 {#gs-audiences}
 
@@ -27,6 +27,16 @@ Experience Platform 連合オーディエンス構成を使用すると、[構�
 構成を実行すると、結果のオーディエンスが外部オーディエンスとして Adobe Experience Platform に保存され、Adobe Real-Time Customer Data Platform や Adobe Journey Optimizer で使用できるようになります。
 
 これらのオーディエンスは、Adobe Experience Platform でサポートされている任意の宛先に対してアクティブ化できます。 宛先の操作について詳しくは、[Adobe Experience Platform](https://experienceleague.adobe.com/ja/docs/experience-platform/destinations/home){target="_blank"} を参照してください
+
+>[!IMPORTANT]
+>
+>連合オーディエンス構成でオーディエンスを作成する前に、データウェアハウス内のソースデータがデータハイジーン要件を満たしていることを確認してください。 ソースデータ内でサポートされていない文字を使用すると、オーディエンスポータルでオーディエンスの作成が失敗する可能性があります。
+>
+>サポートされていない文字の例には、次のようなものがあります。
+>* バックスラッシュ （`\`）
+>* 値内の二重引用符（`"`）
+>* 二重引用符の後にコンマ （`"",`）が続きます。例：`""Nation Wide Financial"", Investment`
+>* `\u0000`や`\u0002`などの制御文字
 
 >[!NOTE]
 >
