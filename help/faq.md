@@ -12,15 +12,15 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '981'
-ht-degree: 75%
+ht-degree: 100%
 ---
 # よくある質問 {#faq}
 
 以下は、Adobe Experience Platform 連合オーディエンス構成に関するよくある質問のリストです。 また、Adobe Experience Platform セグメント化サービスに関するグローバル FAQ については、[このページ](https://experienceleague.adobe.com/ja/docs/experience-platform/segmentation/faq){target="_blank"}も参照してください。
 
-## Federated Audience Compositionにアクセスするには、どのような権限が必要ですか？
+## 連合オーディエンス構成にアクセスするには、どのような権限が必要ですか？
 
 +++ 回答
 
@@ -49,11 +49,11 @@ ht-degree: 75%
 
 +++
 
-## 複数のデータウェアハウスを同じコンポジションでクエリできますか？
+## 同じ構成内で複数のデータウェアハウスに対してクエリを実行できますか？
 
 +++ 回答
 
-はい、複数のウェアハウスに対して同じ構成でクエリを実行し、複数のソースからのデータを組み合わせることができます。  通常、各[&#x200B; コンポジションアクティビティ &#x200B;](./compositions/activities.md) （クエリ、エンリッチメント、分割など） アクティビティの設定、ターゲットとなるデータベース（フェデレーションデータアクセスの複数のケースが可能）、実行の結果を含む1つ以上のワークテーブルの出力に応じて、1つまたは複数のSQL ステートメントを実行します。 これらのワークテーブルは、連続するアクティビティの入力として使用されます。
+はい、複数のウェアハウスに対して同じ構成でクエリを実行し、複数のソースからのデータを組み合わせることができます。  通常、各[構成アクティビティ](./compositions/activities.md)（クエリ、エンリッチメント、分割など） アクティビティの設定、対象のデータベース（連合データアクセスのケースが複数存在する場合があります）、および実行結果を含む 1 つ以上のワークテーブルの出力に応じて、1 つまたは複数の SQL 文を実行します。 これらのワークテーブルは、連続するアクティビティの入力として使用されます。
 
 +++
 
@@ -77,7 +77,7 @@ ht-degree: 75%
 * これらのテーブルの説明を保存する
 +++
 
-## Federated Audience Compositionに一時的なストレージはありますか？
+## 連合オーディエンス構成に一時ストレージはありますか？
 
 +++ 回答
 
@@ -85,7 +85,7 @@ ht-degree: 75%
 
 +++
 
-## Federated Audience Compositionは、ダウンストリームのシステムに送信するユーザーのリストの物理的なコピーを保存しますか？
+## 連合オーディエンス構成は、ダウンストリームシステムに送信する、その対象ユーザーのリストの物理的なコピーを格納しますか？
 
 +++ 回答
 
@@ -101,7 +101,7 @@ ht-degree: 75%
   1. データウェアハウスに存在する追加属性に基づいて、既存の Adobe Experience Platform オーディエンスを絞り込みます。<!--For example, you have an audience of customers who have shown interest in a particular product on the website for the last two months. You now want to take this audience and further segment it using Federated Audience Composition to only include customers who have a high credit score. The credit score is deemed sensitive and individual credit score data points are not copied over from the data warehouse.-->
 +++
 
-## オーディエンス作成とオーディエンスエンリッチメントのユースケースパターンのデータが保持されていない場合、一時的にどのように保存されますか？
+## オーディエンス作成とオーディエンスエンリッチメントのユースケースパターンのデータが永続化されていない場合、一時的にどのように保存されますか？
 
 +++ 回答
 
@@ -113,19 +113,19 @@ ht-degree: 75%
 
 +++ 回答
 
-はい、Audience Portal内でFederated Audience Composition オーディエンスを削除できます。
+はい、オーディエンスポータル内で連合オーディエンス構成のオーディエンスを削除できます。
 
 +++
 
-## 複数のソースからのデータを組み合わせる場合、どのようにデータを結合するのでしょうか？ ID サービスを使用しますか？
+## 複数のソースからデータを組み合わせる場合、どのようにデータを結合しますか？ ID サービスを使用しますか？
 
 +++ 回答
 
-いいえ、構成中に ID サービスは使用しません。 コンポジションで使用される様々なソース間のデータは、CRM ID、ユーザーアカウント番号など、ユーザー定義のロジック（基礎となるモデルで表される）を介して結合されます。データウェアハウスで選択するオーディエンスの識別子として使用されるIDを選択する必要があります。 連合オーディエンス構成からの結果のオーディエンスでは、結果のデータセット内の ID の ID 名前空間を識別する必要があります。
+いいえ、構成中に ID サービスは使用しません。 構成で使用される様々なソース間のデータは、CRM ID やユーザーアカウント番号など、ユーザー定義のロジック（基になるモデルで表現）を通じて結合されます。データウェアハウスで選択するために、オーディエンスで識別子として使用される ID を選択する必要があります。 連合オーディエンス構成からの結果のオーディエンスでは、結果のデータセット内の ID の ID 名前空間を識別する必要があります。
 
 +++
 
-## Federated Audience Compositionでプライバシーリクエストを作成および管理するにはどうすればよいですか？
+## 連合オーディエンス構成でプライバシーリクエストを作成および管理するにはどうすればよいですか？
 
 +++ 回答
 

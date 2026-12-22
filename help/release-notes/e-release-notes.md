@@ -20,13 +20,13 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1191'
-ht-degree: 92%
+ht-degree: 100%
 ---
 # リリースノート {#rn-new}
 
-[!DNL Federated Audience Composition] は、新機能、既存機能の強化、およびバグ修正を継続的に提供します。 すべての変更は、このリリースノートに統合されます。 [!DNL Federated Audience Composition] が [!DNL Adobe Experience Platform] でネイティブに構築され、最新のイノベーションや改善点を引き継いでいます。 以下の変更点について詳しくは、[Adobe Experience Platform リリースノート](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=ja){target="_blank"}を参照してください。
+[!DNL Federated Audience Composition] は、新機能、既存機能の強化、およびバグ修正を継続的に提供します。 すべての変更は、このリリースノートにまとめられています。 [!DNL Federated Audience Composition] が [!DNL Adobe Experience Platform] でネイティブに構築され、最新のイノベーションや改善点を引き継いでいます。 以下の変更点について詳しくは、[Adobe Experience Platform リリースノート](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=ja){target="_blank"}を参照してください。
 
 ## 2025年7月リリース {#fac-25-7}
 
@@ -58,13 +58,13 @@ ht-degree: 92%
 
 * **プロファイルエンリッチメントのユースケースでの増分更新**
 
-  プロファイルを保存アクティビティで、増分更新がサポートされるようになりました。 増分更新を使用すると、外部データウェアハウスのデータでプロファイルを強化しながら、増分データのクエリと更新を実行できます。
+  「Save profiles」アクティビティで、増分更新がサポートされるようになりました。 増分更新を使用すると、外部データウェアハウスのデータでプロファイルを強化しながら、増分データのクエリと更新を実行できます。
 
 ## 2025年4月リリース {#fac-25-4}
 
 ### 機能強化 {#fac-25-4-improvements}
 
-このリリースには、以下の機能強化が含まれています。
+このリリースには、以下の改善が含まれています。
 
 * **データモデルのキャンバス表示**
 
@@ -86,7 +86,7 @@ ht-degree: 92%
 
 * **Snowflake の安全な接続**
 
-  この新しいリリースでは、Federated Audience Compositionは、Microsoft AzureでホストされているAmazon Redshift データベースへの安全なPrivateLink接続をサポートしています。 [詳細情報](../connections/home.md#amazon-redshift)
+  この新しいリリースでは、連合オーディエンス構成は、Microsoft Azure でホストされている Amazon Redshift データベースへの安全な PrivateLink 接続をサポートします。 [詳細情報](../connections/home.md#amazon-redshift)
 
 ## 2025年3月リリース {#fac-25-3}
 
@@ -117,7 +117,7 @@ ht-degree: 92%
 
 * **Databricks 接続**
 
-  この新しいリリースでは、Federated Audience Compositionで、Databricks データベース接続のPrivateLink接続がサポートされるようになりました。
+  この新しいリリースでは、連合オーディエンス構成で Databricks データベース接続用の PrivateLink 接続がサポートされるようになりました。
   これには、PrivateLink 経由で Amazon Web Services（AWS）でホストされている Databricks データベースへの安全な接続と、VPN 経由で Microsoft Azure でホストされている Databricks データベースへの安全な接続が含まれます。 [詳細情報](../connections/home.md#databricks)
 
 * **B2B CDP のお客様のサポート**
@@ -126,7 +126,7 @@ ht-degree: 92%
 
 * **Snowflake の安全な接続**
 
-  この新しいリリースでは、Federated Audience Compositionは、Microsoft AzureでホストされているSnowflake データベースへの安全なPrivateLink接続をサポートしています。 [詳細情報](../connections/home.md#snowflake)
+  この新しいリリースでは、連合オーディエンス構成が Microsoft Azure でホストされている Snowflake データベースへの安全な PrivateLink 接続をサポートします。 [詳細情報](../connections/home.md#snowflake)
 
 ## 2025年2月リリース {#fac-25-2}
 
@@ -156,7 +156,7 @@ ht-degree: 92%
 
 * **IP アドレス許可リスト**
 
-  Adobe Experience Platform ユーザーインターフェイスで連合データベースを追加する際に、連合オーディエンス構成インスタンスに関連付けられた IP アドレスを直接表示できるようになりました。 これにより、これらの IP を簡単にコピーして承認し、データベースに接続して、セキュリティと柔軟性を向上させることができます。 [詳細情報](../connections/home.md)
+  Adobe Experience Platform ユーザーインターフェイスで連合データベースを追加する際に、連合オーディエンス構成インスタンスに関連付けられた IP アドレスを直接表示できるようになりました。 これにより、これらの IP を簡単にコピーして承認し、データベースへの接続を許可して、セキュリティと柔軟性を向上させることができます。 [詳細情報](../connections/home.md)
 
 ## 2024年10月リリース {#fac-24-10}
 
@@ -175,7 +175,7 @@ ht-degree: 92%
 
 * **AWS PrivateLink を介した Snowflake への安全なアクセスのサポート**
 
-  PrivateLinkを介した外部Snowflake データウェアハウスへの安全なアクセスがサポートされるようになりました。 Snowflake アカウントは、Amazon Web Services（AWS）でホストされ、連合オーディエンス構成環境と同じ地域に配置されている必要があります。 Snowflake アカウントへの安全なアクセスの設定について詳しくは、アドビ担当者にお問い合わせください。 [詳細情報](../connections/home.md#snowflake)
+  PrivateLink を介した外部 Snowflake データウェアハウスへの安全なアクセスがサポートされるようになりました。 Snowflake アカウントは、Amazon Web Services（AWS）でホストされ、連合オーディエンス構成環境と同じ地域に配置されている必要があります。 Snowflake アカウントへの安全なアクセスの設定について詳しくは、アドビ担当者にお問い合わせください。 [詳細情報](../connections/home.md#snowflake)
 
 * **Amazon Redshift Serverless のサポート**
 
@@ -187,7 +187,7 @@ ht-degree: 92%
 
 * **既存のスキーマの更新**
 
-  フェデレーションデータベースで列を作成、変更、または削除する際に、対応するスキーマで「**[!UICONTROL スキーマを更新]**」を選択して、変更を検出および適用できるようになりました。 [詳細情報](../data-modelling/schemas.md#schema-refresh)
+  連合データベースで列を作成、変更、削除した場合、対応するスキーマで「**[!UICONTROL スキーマを更新]**」を選択して、変更を検出して適用できるようになりました。 [詳細情報](../data-modelling/schemas.md#schema-refresh)
 
 * **新しい構成とのデータモデルの関連付け**
 
