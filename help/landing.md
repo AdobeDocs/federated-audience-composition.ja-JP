@@ -1,6 +1,6 @@
 ---
-title: Adobe Experience Platform 連合オーディエンス構成ドキュメントのホームページ
-description: 連合オーディエンス構成ドキュメント
+title: Adobe Experience Platform 連合オーディエンス構成ドキュメンテーションのホームページ
+description: 連合オーディエンス構成ドキュメンテーション
 exl-id: 5cb18794-ae38-4ed7-9ce2-112bc6ae8dce
 TQID: https://experienceleague.adobe.com/LV-FlDaa90Z0V1dRxZV8452xrf6FsscjndNpIEjHeIY
 product_v2:
@@ -10,21 +10,21 @@ topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
 source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '275'
-ht-degree: 94%
+ht-degree: 100%
 ---
-# 連合オーディエンス構成ドキュメント {#fac-home}
+# 連合オーディエンス構成ドキュメンテーション {#fac-home}
 
-Adobe Experience Platform 連合オーディエンス構成ドキュメントへようこそ。
+Adobe Experience Platform 連合オーディエンス構成ドキュメンテーションへようこそ。
 
-Experience Platform 連合オーディエンス構成は、Adobe Real-time CDP および Adobe Journey Optimizer のユーザーにデータ管理の柔軟性と効率性を提供します。 連合オーディエンス構成を使用すると、マーケター向けのわかりやすい UI を使用してエンタープライズデータウェアハウスにアクセスし、基になるエンタープライズデータを保持せずにオーディエンスを作成して、Adobe Experience Platform ワークフローでデータセットを活用できます。 これにより、エクスペリエンスのユースケースでデータウェアハウスにアクセスする際のデータ移動を削減できます。
+Experience Platform 連合オーディエンス構成は、Adobe Real-Time CDP および Adobe Journey Optimizer のユーザーにデータ管理の柔軟性と効率性を提供します。 連合オーディエンス構成を使用すると、マーケター向けのわかりやすい UI を使用してエンタープライズデータウェアハウスにアクセスし、基になるエンタープライズデータを保持せずにオーディエンスを作成して、Adobe Experience Platform ワークフローでデータセットを活用できます。 これにより、エクスペリエンスのユースケースでデータウェアハウスにアクセスする際のデータ移動を削減できます。
 
 >[!BEGINTABS]
 
 >[!TAB 新機能]
 
-連合オーディエンス構成を使用すると、外部データウェアハウスからの生データを使用して、フェデレーション構成を通じてオーディエンスを作成、絞り込み、強化できます。
+連合オーディエンス構成を使用すると、外部データウェアハウスからの生データを使用して、連合構成を通じてオーディエンスを作成、絞り込み、強化できます。
 
 [![画像](assets/learn-more-button.svg)](release-notes/latest.md)
 
@@ -36,7 +36,7 @@ Experience Platform 連合オーディエンス構成は、Adobe Real-time CDP �
 
 >[!TAB オーディエンスの構成]
 
-アクティビティの追加と設定（分割、エンリッチメント、クエリなど） オーディエンスを作成するのに最適な方法です。
+アクティビティ（分割、エンリッチメント、クエリなど）を追加および設定 構成を構築し、オーディエンスを作成します。
 
 [![画像](assets/learn-more-button.svg)](compositions/home.md)
 

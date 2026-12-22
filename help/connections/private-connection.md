@@ -2,9 +2,9 @@
 title: プライベート接続を使用した連合オーディエンス構成への接続
 description: プライベート接続を使用して連合オーディエンス構成を設定し、接続する方法について説明します。 これには、PrivateLink やサイト間 VPN が含まれます。
 source-git-commit: 859e692aa812cd1784b0aeeeb1002b6ec7beada0
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1600'
-ht-degree: 96%
+ht-degree: 100%
 ---
 
 # 連合オーディエンス構成へのプライベート接続
@@ -144,10 +144,10 @@ Azure Virtual Network Gateway と Synapse プライベートエンドポイン�
 
 Google Big Query に接続するには、まず Google Cloud Platform High Availability VPN Gateway と Cloud Router を作成する必要があります。
 
-GCP HA VPN ゲートウェイとクラウドルーターを設定したら、次の詳細をAdobe カスタマーケア担当者にお知らせください。
+GCP HA VPN ゲートウェイとクラウドルーターを設定したら、次の詳細をアドビカスタマーケア担当者と共有してください。
 
 * GCP HA VPN ゲートウェイの詳細
-* Private Service Connect （PSC） IP アドレス
-* 自律システム番号（ASN）
+* Private Service Connect（PSC）IP アドレス
+* AS 番号（ASN）
 
-Google Cloud Platform アカウントでVPN トンネルを設定できるようになりました。 詳しくは、[HA VPN接続の作成ガイド &#x200B;](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws?hl=ja)に関するGoogle Cloud ドキュメントを参照してください。
+これで、Google Cloud Platform アカウントで VPN トンネルを設定できるようになりました。 詳しくは、Google Cloud ドキュメントの [HA VPN 接続の作成ガイド](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws?hl=ja)を参照してください。

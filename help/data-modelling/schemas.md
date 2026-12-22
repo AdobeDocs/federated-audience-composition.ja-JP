@@ -1,7 +1,7 @@
 ---
 audience: end-user
 title: スキーマの基本を学ぶ
-description: スキーマの開始方法について説明します
+description: スキーマの使い始めについて説明します
 exl-id: 2c939185-f1c1-4f2b-ae1b-e2539e121eff
 TQID: https://experienceleague.adobe.com/cpkFeiskYDpixNo01llqC3UKK8XfewN7XC2yAf1wOYQ
 product_v2:
@@ -15,9 +15,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '580'
-ht-degree: 99%
+ht-degree: 100%
 ---
 # スキーマの概要 {#schemas}
 
@@ -25,7 +25,7 @@ ht-degree: 99%
 >
 >スキーマにアクセスするには、次のいずれかの権限が必要です。
 >
->-**フェデレーションスキーマの管理**
+>-**連合スキーマの管理**
 >-**連合スキーマの表示**
 >
 >必要な権限について詳しくは、[アクセス制御ガイド](/help/governance-privacy-security/access-control.md)を参照してください。
@@ -52,14 +52,14 @@ ht-degree: 99%
 
 >[!CONTEXTUALHELP]
 >id="dc_schema_filter_sources"
->title="フィルタリングするソースデータベースの選択"
->abstract="ソースに基づいてスキーマをフィルタリングできます。 1 つまたは複数の連合データベースを選択して、このスキーマを表示します。"
+>title="フィルタリングするソースデータベースを選択します"
+>abstract="ソースに基づいてスキーマをフィルタリングできます。 1 つまたは複数の連合データベースを選択して、それらのスキーマを表示します。"
 
 スキーマは、データベースのテーブルの表現です。 これは、データをデータベーステーブルに関連付ける方法を定義するアプリケーション内のオブジェクトです。
 
 スキーマを作成することにより、Experience Platform 連合オーディエンス構成でテーブルの表現を定義できます。
 
-* ユーザーが理解しやすいように、わかりやすい名前と説明を指定します
+* ユーザが理解しやすいように、わかりやすい名前と説明を指定します
 * 実際の用途に応じて各フィールドの表示を決定します
 * [データモデル](../data-modelling/models.md#data-model-start)で必要に応じて、このプライマリキー間のスキーマをリンクするために、プライマリキーを選択します
 
@@ -71,7 +71,7 @@ ht-degree: 99%
 
 連合オーディエンス構成でスキーマを作成するには、「**[!UICONTROL 連合データ]**」セクションで「**[!UICONTROL モデル]**」を選択します。 「**[!UICONTROL スキーマ]**」タブで、「**[!UICONTROL スキーマを作成]**」を選択します。
 
-![&#x200B; 「スキーマを作成」ボタンは、「連合オーディエンス構成スキーマ」セクションでハイライト表示されます。](assets/schemas/schema_create.png){zoomable="yes"}
+![ 「スキーマを作成」ボタンは、「連合オーディエンス構成スキーマ」セクションでハイライト表示されます。](assets/schemas/schema_create.png){zoomable="yes"}
 
 **[!UICONTROL 連合データベースを選択]**&#x200B;ポップオーバーが表示されます。 このポップオーバーで、「[ソースデータベース](/help/connections/home.md)」を選択し、「**[!UICONTROL 次へ]**」をクリックします。
 

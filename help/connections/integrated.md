@@ -17,9 +17,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: 10dcdd07bea2a69db4f2413faa7979d3c58de318
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '4460'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # Experience Platform UI での接続の作成
 
@@ -229,7 +229,7 @@ Google BigQuery を選択した後、連合オーディエンス構成に接続�
 | フィールド | 説明 |
 | ----- | ----------- |
 | サービスアカウント | サービスアカウントのメールアドレス。 詳しくは、[Google Cloud サービスアカウントに関するドキュメント](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}を参照してください。 |
-| キーファイルのパス | Google Cloudからダウンロードされたとおりに、Google Cloud サービスのアカウントキーファイルの完全なJSON コンテンツを貼り付けます。 開始する中括弧（`{`）から終了する中括弧（`}`）までのJSON オブジェクト全体を含めます。<br><br>**重要：** **キーファイルパス** フィールドには、ファイルパスではなく、サービスアカウントキーファイルの完全なJSON コンテンツが必要です。 ファイルパス、部分的なJSON コンテンツ、またはキーファイルの変更バージョンは入力しないでください。 |
+| キーファイルのパス | Google Cloud からダウンロードしたとおりに、Google Cloud サービスアカウントキーファイルの完全な JSON の内容を貼り付けます。 開き中括弧（`{`）から閉じ中括弧（`}`）まで、JSON オブジェクト全体を含めます。<br><br>**重要：**「**キーファイルのパス**」フィールドには、ファイルパスではなく、サービスアカウントキーファイルの完全な JSON 内容を入力する必要があります。 ファイルパス、部分的な JSON コンテンツ、またはキーファイルの変更バージョンは入力しないでください。 |
 
 「**[!UICONTROL OAuth2 認証コード]**」を選択した場合は、次のログイン情報を追加できます。
 
